@@ -1,2 +1,2 @@
 Welcome to wiki!!!
-sss
+1
